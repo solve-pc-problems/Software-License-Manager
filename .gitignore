@@ -1,0 +1,5 @@
+*.log
+Software-License-Report*.txt
+.env
+*.key
+*.pfx
